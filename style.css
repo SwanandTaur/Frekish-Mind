@@ -1,0 +1,445 @@
+@import url("https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Alan Sans", sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.nav {
+  height: 10%;
+  width: 100%;
+  background-color: rgb(14, 13, 13);
+  color: #fff;
+  display: flex;
+  padding: 5px 5%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav #logo {
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.nav #logo:hover{
+  color:rgb(3, 249, 3) ;
+  cursor: pointer;
+}
+
+.nav ul {
+  width: 350px;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 20px;
+  font-size: 18px;
+  list-style: none;
+  border-radius: 50px;
+  background-color: rgb(23, 20, 20);
+  cursor: pointer;
+}
+
+.nav ul :hover{
+    border-bottom: 2px solid rgb(3, 249, 3);
+    color: rgb(3, 249, 3); 
+}
+
+.nav .right {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.nav .right button {
+  background-color: transparent;
+  border: 1px solid #fff;
+  border-radius: 50px;
+  padding: 10px 20px;
+  color: #fff;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.nav .right button:hover{
+    border: 1px solid rgb(3, 249, 3);
+    background-color: rgb(3, 249, 3);
+}
+
+.main {
+  height: 90%;
+  width: 100%;
+  background-color: rgb(14, 13, 13);
+  background-image: url("/images/background.webp");
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: 40%;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.main #monkeyLogo{
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main .middle{
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.main .middle .first {
+  font-size: 50px;
+  font-weight: 300;
+}
+
+.main .middle .first i{
+    color: rgb(3, 249, 3);
+}
+.main .middle img{
+  height: 50vh;
+}
+
+.main .middle .second {
+  font-size: 50px;
+  font-weight: 500;
+}
+
+.main .sticker {
+  text-align: start;
+}
+
+.main .sticker #imgBack{
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  box-shadow: -1px -1px 1px #ffffff0f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main .sticker #imgBack img{
+  height: 140px;
+  padding: 10px;
+  background-color: rgb(19, 17, 17);
+  border-radius: 50%;
+}
+
+.main .sticker .about{
+  width: 220px;
+  font-size: 16px;
+}
+
+.main #curlyArrow{
+  position: absolute;
+  top: 28%;
+  left: 25%;
+  transform: rotate(180deg);
+}
+
+.main .users {
+  height: 425px;
+  width: 25%;
+  padding: 0 100px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main .users .userContainer {
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main .users #first {
+  border-bottom: 1px solid rgb(3, 249, 3);
+}
+
+.main .users #second {
+  border-bottom: 1px solid rgb(3, 249, 3);
+}
+
+.main .users .userContainer h1 {
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.main .users .userContainer h1 span {
+  color: rgb(3, 249, 3);
+}
+
+.main .users .userContainer p {
+  font-size: 15px;
+  color: rgb(3, 249, 3);
+}
+
+.main .users i {
+  font-size: 35px;
+  font-weight: 100;
+  color: #000;
+  background-color: rgb(3, 249, 3);
+  border-radius: 50%;
+  padding: 8px;
+}
+
+.main .users i:hover{
+    background-color: transparent;
+    color: #fff;
+    cursor: pointer;
+}
+
+.secondPage {
+  height: 100%;
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+}
+
+.secondPage .upper {
+  height: 20%;
+  display: flex;
+  padding: 0 5%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.secondPage .upper #title {
+  display: flex;
+  flex-direction: column;
+}
+
+.secondPage .upper #title h3 {
+  color: rgb(3, 249, 3);
+  font-weight: 400;
+}
+
+.secondPage .upper #title h1{
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.secondPage .upper .para {
+  width: 380px;
+  font-size: 15px;
+}
+
+.secondPage .upper .right {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.secondPage .upper .right button {
+  height: 50px;
+  width: 50px;
+  border-radius: 10px;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.secondPage .upper .right #prevBtn {
+  color: #fff;
+  background-color: #000;
+  box-shadow: -1px -1px 1px #ffffff1e;
+}
+
+.secondPage .upper .right #prevBtn:hover{
+    background-color: #fff;
+    color: #000;
+}
+.secondPage .upper .right #nextBtn:hover{
+    color: #fff;
+    background-color: #000;
+}
+
+.secondPage{
+    position: relative;
+}
+
+.secondPage .auctions {
+  height: 80%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.secondPage .auctions .container {
+  height: 92%;
+  width: 24%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  color: #fff;
+  position: relative;
+}
+
+.secondPage .auctions .container .subContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(19, 17, 17);
+  border: 1px solid green;
+  padding: 15px;
+  border-radius: 20px;
+  border: 1px solid rgba(128, 128, 128, 0.217);
+}
+
+.secondPage .auctions .container .subContainer .para {
+  position: absolute;
+  right: 50px;
+  top: 20px;
+  color: #fff;
+  z-index: 2;
+  font-size: 12px;
+}
+
+.secondPage .auctions .container .subContainer .bottom {
+  position: absolute;
+  left: 40px;
+  bottom: 85px;
+  color: #fff;
+  z-index: 2;
+  font-size: 20px;
+}
+.secondPage .auctions .container .subContainer #upper {
+  position: absolute;
+  left: 0;
+  top: 40px;
+  color: #fff;
+  z-index: 2;
+  font-size: 30px;
+  color: #000;
+  font-size: 15px;
+  height: 50px;
+  width: 120px;
+  text-align: center;
+  line-height: 30px;
+  border-radius: 3px;
+  clip-path: polygon(0 0, 44% 0, 100% 0, 100% 67%, 9% 68%, 10% 100%, 0 66%);
+}
+
+.secondPage .auctions .container .subContainer #upper p{
+  
+}
+
+
+.secondPage .auctions #purple .subContainer #upper{
+     background-color: rgb(3, 249, 3); 
+}
+.secondPage .auctions #green .subContainer #upper{
+    color: #fff;
+     background-color: rgb(255, 77, 0); 
+}
+.secondPage .auctions #orange .subContainer #upper{
+     background-color: rgb(3, 249, 3); 
+}
+
+.secondPage .auctions .container .subContainer .para .time {
+  font-size: 13px;
+}
+
+.secondPage .auctions .container .subContainer .cards {
+  height: 350px;
+  width: 270px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  clip-path: polygon(
+    0 17%,
+    0 0,
+    24% 0,
+    47% 0,
+    59% 7%,
+    100% 7%,
+    100% 84%,
+    100% 100%,
+    71% 100%,
+    55% 100%,
+    49% 93%,
+    0 93%
+  );
+}
+
+.secondPage .auctions #purple .subContainer .cards{
+  background-color: rgb(176, 0, 176);
+}
+.secondPage .auctions #green .subContainer .cards{
+  background-color: rgb(3, 249, 3);
+}
+.secondPage .auctions #orange .subContainer .cards{
+  background-color: rgb(255, 77, 0);
+}
+
+.secondPage .auctions .container .subContainer .cards img {
+  height: 350px;
+}
+
+.secondPage .auctions .container button{
+    color: #fff;
+    background-color: rgb(19, 17, 17);
+    border: 1px solid rgba(128, 128, 128, 0.073);
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.secondPage .auctions #purple #purple{
+    box-shadow: 2px 2px 3px rgb(176, 0, 176);
+}
+.secondPage .auctions #purple #purple:hover{
+  box-shadow: -3px -3px 5px rgb(176, 0, 176);
+}
+.secondPage .auctions #green #purple{
+    box-shadow: 2px 2px 3px rgb(3, 249, 3);
+}
+.secondPage .auctions #green #purple:hover{
+    box-shadow: -3px -3px 5px rgb(3, 249, 3);
+}
+.secondPage .auctions #orange #purple{
+    box-shadow: 2px 2px 3px rgb(255, 77, 0);
+}
+.secondPage .auctions #orange #purple:hover{
+    box-shadow: -3px -3px 5px rgb(255, 77, 0);
+}
+
+.secondPage #curlyArrow{
+    position: absolute;
+    transform: rotate(180deg);
+    top: 70px;
+    left: 18%;
+    height: 60px;
+}
+
+
+
